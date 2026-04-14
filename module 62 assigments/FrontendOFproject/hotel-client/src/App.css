@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+
+@theme {
+  --color-brand-dark: #012A4A;
+  --color-brand-navy: #014F86;
+  --color-brand-lapis: #2C7DA0;
+  --color-brand-sky: #89C2D9;
+}
